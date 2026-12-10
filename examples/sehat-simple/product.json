@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "features": [
+    "bilingual educational landing page"
+  ],
+  "deployment_status": "local only",
+  "url": null
+}
