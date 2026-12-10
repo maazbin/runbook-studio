@@ -1,0 +1,2 @@
+# Companion skills
+Install Brand Runbook from https://github.com/maazbin/brand-runbook and Creator Runbook from https://github.com/maazbin/creator-runbook. Read their current SKILL.md instructions. Pass the project brand.json, generated assets and creative-brief.md; adapt to the actual Creator interface. Integration is not yet end-to-end tested. Run `python skills/runbook-studio/scripts/studio.py dashboard examples/sehat-simple` to generate a local inventory. Serve the example using `python -m http.server 8000 --directory examples/sehat-simple/site`.
